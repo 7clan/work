@@ -7,15 +7,24 @@ import re
 def run(base, prefix, screenshot_dir=None):
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.environ.get("CHROMIUM_BIN") or None, args=["--no-sandbox"])
-        for width, height in [(390,844),(768,1024),(1440,1000)]:
+        for width, height in [(320,740),(390,844),(768,1024),(1440,1000)]:
             page = browser.new_page(viewport={"width":width,"height":height})
-            errors, outsiders = [], []
+            errors, outsiders, bad_responses = [], [], []
+            page.on("response",lambda res:bad_responses.append((res.status,res.url)) if res.status>=400 else None)
             page.on("pageerror",lambda error:errors.append(str(error)))
             page.on("request",lambda req:outsiders.append(req.url) if not req.url.startswith(base) else None)
             response = page.goto(base+prefix,wait_until="networkidle")
             assert response.status == 200, response.status
             assert "noindex" in response.headers.get("x-robots-tag","")
             assert page.locator("h1").count()==1
+            page.evaluate("document.fonts.ready")
+            assert page.evaluate("document.fonts.check('700 32px SF Kufi')")
+            for img in page.locator("img").all():
+                img.scroll_into_view_if_needed()
+                assert img.evaluate("el => el.complete && el.naturalWidth > 0")
+            for anchor in ("service-suit","service-regular","service-kids"):
+                assert page.locator(f".sf-hero-bottom a[href='#{anchor}']").count()==1
+                assert page.locator("#"+anchor).count()==1
             assert page.locator("main").evaluate("(e)=>getComputedStyle(e).direction")=="rtl"
             for id_ in ["services","portfolio","trainers","packages","contact"]:
                 assert page.locator("#"+id_).count()==1, id_
@@ -42,6 +51,7 @@ def run(base, prefix, screenshot_dir=None):
             assert "السياسات" in page.locator("h1").inner_text()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
             assert not errors, errors
+            assert not bad_responses, bad_responses
             assert not outsiders, outsiders
             print(f"PASS {prefix or '/'} at {width}px: RTL, layout, navigation, all outcomes, invalid query, policies, no page errors or external requests")
             page.close()

@@ -4,7 +4,7 @@ import re
 import unittest
 from pathlib import Path
 from xml.etree import ElementTree as ET
-from preview import ROOT, catalog, render_page
+from preview import ROOT, PUBLIC_ASSETS, catalog, render_page
 
 class ModuleChecks(unittest.TestCase):
     def test_manifest_and_python(self):
@@ -16,6 +16,9 @@ class ModuleChecks(unittest.TestCase):
             ET.parse(ROOT / path)
         for asset in manifest["assets"]["web.assets_frontend"]:
             self.assertTrue((ROOT.parent / asset).is_file())
+        for path, (asset, content_type) in PUBLIC_ASSETS.items():
+            self.assertTrue((ROOT / asset).is_file(), path)
+            self.assertGreater((ROOT / asset).stat().st_size, 1000)
         for source in ROOT.rglob("*.py"):
             ast.parse(source.read_text(), filename=str(source))
         controller = (ROOT / "controllers/main.py").read_text()

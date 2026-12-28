@@ -1,10 +1,10 @@
 # Native Odoo vs independent Next.js
 
-Both branches are working-source previews for the same public website scope. Neither is a production store or an internal management system. The Arabic brand text, identity, gallery/photo slots, trainer information, contact details, prices and policies are placeholders. Training categories and 8/18/32 sessions over 1/2/3 months were discussed preliminarily and need confirmation. No package or offer is approved.
+Both branches are working-source previews for the same public website scope. Neither is a production store or an internal management system. The Arabic brand text, identity, gallery/photo placeholders and labeled AI concept images, trainer information, contact details, prices and policies are placeholders. Training categories and 8/18/32 sessions over 1/2/3 months were discussed preliminarily and need confirmation. No package or offer is approved.
 
 | Dimension | Native Odoo (fully-odoo) | Independent (independent-nextjs) |
 | --- | --- | --- |
-| Frontend | Odoo 19 QWeb templates, scoped CSS; warm editorial style | Next.js App Router, React, TypeScript, custom CSS; bold athletic style |
+| Frontend | Odoo 19 QWeb templates, scoped CSS; cinematic indigo/orange editorial sports style | Next.js App Router, React, TypeScript, custom CSS; bold athletic style |
 | Backend | Odoo HTTP controllers and Odoo runtime | Next.js server rendering and stateless validation |
 | Database | Odoo needs PostgreSQL; module defines no business model and stores no checkout/customer data | No DB for this scope; later managed PostgreSQL only when confirmed |
 | Deployment | Odoo 19 custom-addon-capable hosting; Docker local reference | One managed Node.js service; local npm |

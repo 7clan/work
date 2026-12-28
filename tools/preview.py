@@ -16,6 +16,15 @@ catalog = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(catalog)
 TEMPLATES = {t.attrib["id"]: t for t in ET.parse(ROOT / "views/templates.xml").getroot()}
 CSS_PATH = "/fitness-preview.css"
+STATIC_PREFIX = "/saudi_fitness_website/static/src/"
+PUBLIC_ASSETS = {
+    STATIC_PREFIX + "img/campaign.webp": ("static/src/img/campaign.webp", "image/webp"),
+    STATIC_PREFIX + "img/editorial.webp": ("static/src/img/editorial.webp", "image/webp"),
+    STATIC_PREFIX + "img/studio.webp": ("static/src/img/studio.webp", "image/webp"),
+    STATIC_PREFIX + "fonts/NotoKufiArabic-Bold.woff2": ("static/src/fonts/NotoKufiArabic-Bold.woff2", "font/woff2"),
+    STATIC_PREFIX + "fonts/NotoSansArabic-Regular.woff2": ("static/src/fonts/NotoSansArabic-Regular.woff2", "font/woff2"),
+}
+
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 
 def expr(source, ctx):
@@ -121,6 +130,9 @@ class Handler(BaseHTTPRequestHandler):
         if parts.path == CSS_PATH:
             body = (ROOT / "static/src/css/fitness.css").read_bytes()
             kind = "text/css; charset=utf-8"
+        elif parts.path in PUBLIC_ASSETS:
+            source, kind = PUBLIC_ASSETS[parts.path]
+            body = (ROOT / source).read_bytes()
         else:
             result = render_page(parts.path, parse_qs(parts.query, keep_blank_values=True))
             if result is None:

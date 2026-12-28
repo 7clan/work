@@ -7,15 +7,15 @@
             <t t-set="additional_title">خدمات اللياقة — معاينة</t>
             <div id="wrap" class="sf-site" dir="rtl" lang="ar">
                 <a class="sf-skip" href="#fitness-main">انتقل إلى المحتوى</a>
-                <div class="sf-notice">معاينة خاصة · جميع المعلومات غير المعتمدة موضحة · لا دفع حقيقي</div>
+                <div class="sf-notice">معاينة خاصة للتصميم · الصور تصورية والمحتوى قيد الاعتماد · لا دفع حقيقي</div>
                 <header class="sf-header"><div class="sf-container sf-header-inner">
-                    <a class="sf-brand" href="/fitness"><span class="sf-mark" aria-hidden="true">◒</span><span>خدمات اللياقة<small>اسم تجريبي · الشعار مطلوب</small></span></a>
+                    <a class="sf-brand" href="/fitness"><span class="sf-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>خدمات اللياقة<small>الاسم والشعار مطلوبان</small></span></a>
                     <nav aria-label="التنقل الرئيسي"><a href="/fitness#services">الخدمات</a><a href="/fitness#portfolio">الملف التعريفي</a><a href="/fitness#trainers">المدربات</a><a href="/fitness#packages">الباقات</a><a href="/fitness#contact">التواصل</a></nav>
                     <a href="/fitness/checkout" class="sf-btn sf-small">جرّبي الدفع ←</a>
                 </div></header>
                 <t t-out="0"/>
                 <footer class="sf-footer"><div class="sf-container sf-footer-inner">
-                    <div><a class="sf-brand" href="/fitness"><span class="sf-mark" aria-hidden="true">◒</span><span>خدمات اللياقة<small>الاسم والهوية بحاجة إلى اعتماد</small></span></a><p>معاينة محلية غير مخصصة لاستقبال الطلبات أو النشر.</p></div>
+                    <div><a class="sf-brand" href="/fitness"><span class="sf-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>خدمات اللياقة<small>الاسم والهوية بحاجة إلى اعتماد</small></span></a><p>معاينة محلية غير مخصصة لاستقبال الطلبات أو النشر.</p></div>
                     <div class="sf-footer-links"><a href="/fitness#contact">التواصل</a><a href="/fitness/policies">السياسات (تحتاج إلى اعتماد)</a><a href="/fitness/checkout">الدفع التجريبي</a></div>
                 </div></footer>
             </div>
@@ -23,33 +23,63 @@
     </template>
     <template id="home" name="Fitness public home">
         <t t-call="saudi_fitness_website.shell">
-            <div id="fitness-main">
-                <section class="sf-hero"><div class="sf-container sf-hero-grid">
-                    <div class="sf-hero-copy"><p class="sf-kicker">خدمات اللياقة والتدريب</p><h1>الحركة بدايةٌ<br/> <em>لرحلة جديدة.</em></h1><p>تعرّفي على خدمات التدريب، واكتشفي الباقات المقترحة وتفاصيل الفريق بعد اعتمادها.</p><div class="sf-actions"><a href="#packages" class="sf-btn">استكشفي الباقات ←</a><a href="#services" class="sf-btn sf-outline">تعرّفي على الخدمات</a></div><p class="sf-caption">تقديم مبدئي · الهوية والمحتوى والصور لم تُعتمد بعد</p></div>
-                    <div class="sf-photo sf-hero-photo" role="img" aria-label="مكان مخصص للصورة الرئيسية"><span class="sf-photo-shape" aria-hidden="true"></span><span class="sf-photo-label">الصورة الرئيسية<small>صورة تدريب معتمدة مطلوبة</small></span></div>
-                </div></section>
-                <section class="sf-container sf-section" id="services"><div class="sf-section-head"><div><p class="sf-kicker">الخدمات</p><h2>مسارات مختلفة للحركة.</h2></div><p>الأنواع المذكورة في النقاش الأولي. التفاصيل النهائية والفئات ومواقع التدريب بحاجة إلى تأكيد.</p></div>
+            <div id="fitness-main" class="sf-home">
+                <section class="sf-hero" aria-labelledby="sf-hero-title">
+                    <div class="sf-hero-visual">
+                        <img src="/saudi_fitness_website/static/src/img/campaign.webp" alt="صورة تصورية مولدة بالذكاء الاصطناعي لرياضية بالغة في استوديو تدريبي، لا تمثل المدربات أو الموقع الفعلي" width="1536" height="1024" fetchpriority="high"/>
+                        <div class="sf-hero-focus" aria-hidden="true"></div>
+                        <div class="sf-visual-label"><span></span> صورة تصورية مولدة بالذكاء الاصطناعي</div>
+                    </div>
+                    <div class="sf-container sf-hero-inner">
+                        <div class="sf-hero-copy">
+                            <p class="sf-kicker"><span></span> لياقة وتدريب</p>
+                            <h1 id="sf-hero-title">حركتكِ.<br/><em>بإيقاعكِ.</em></h1>
+                            <p class="sf-hero-lead">تعرّفي على مسارات التدريب والباقات، واختاري ما يناسبكِ من الخدمات بعد اعتماد تفاصيلها.</p>
+                            <div class="sf-actions"><a href="#packages" class="sf-btn">استكشفي الباقات <span aria-hidden="true">↙</span></a><a href="#services" class="sf-hero-link">تعرّفي على الخدمات <span aria-hidden="true">↓</span></a></div>
+                            <p class="sf-caption">محتوى مبدئي — الاسم والصور وتفاصيل التدريب تحتاج إلى اعتماد.</p>
+                        </div>
+                    </div>
+                    <div class="sf-hero-bottom"><div class="sf-container sf-hero-bottom-inner"><a href="#service-suit">التدريب بالبدلة <span aria-hidden="true">↗</span></a><a href="#service-regular">التدريب الاعتيادي <span aria-hidden="true">↗</span></a><a href="#service-kids">فنون قتالية للأطفال <span aria-hidden="true">↗</span></a></div></div>
+                </section>
+                <section class="sf-container sf-section sf-services" id="services">
+                    <div class="sf-section-head sf-editorial-head"><div><p class="sf-kicker">الخدمات</p><h2>مسارات مختلفة.<br/><em>حركة واحدة.</em></h2></div><p>ثلاثة أنواع تدريب ذُكرت في النقاش الأولي. الأسماء والفئات ومواقع التدريب والتفاصيل تحتاج إلى التأكيد.</p></div>
                     <div class="sf-service-grid">
-                        <article class="sf-service"><div class="sf-photo sf-suit" role="img" aria-label="صورة تدريب البدلة مطلوبة"><span class="sf-photo-shape" aria-hidden="true"></span><span class="sf-photo-label">صورة التدريب بالبدلة<small>مطلوبة من العميلة</small></span></div><div class="sf-card-content"><h3>التدريب بالبدلة</h3><p>تفاصيل التدريب وطريقة تقديمه تُضاف بعد الاعتماد.</p><a href="#contact" class="sf-link">استفسري عن الخدمة ←</a></div></article>
-                        <article class="sf-service"><div class="sf-photo sf-regular" role="img" aria-label="صورة التدريب الاعتيادي مطلوبة"><span class="sf-photo-shape" aria-hidden="true"></span><span class="sf-photo-label">صورة التدريب الاعتيادي<small>مطلوبة من العميلة</small></span></div><div class="sf-card-content"><h3>التدريب الاعتيادي</h3><p>نوع التمارين ومدتها والفئات المناسبة: تحتاج إلى تأكيد.</p><a href="#contact" class="sf-link">استفسري عن الخدمة ←</a></div></article>
-                        <article class="sf-service"><div class="sf-photo sf-kids" role="img" aria-label="صورة الأنشطة للأطفال مطلوبة"><span class="sf-photo-shape" aria-hidden="true"></span><span class="sf-photo-label">صورة الأنشطة للأطفال<small>مطلوبة مع إذن الاستخدام</small></span></div><div class="sf-card-content"><h3>فنون قتالية للأطفال</h3><p>كاراتيه / تايكوندو — الاسم النهائي والأعمار والتفاصيل بحاجة إلى تأكيد.</p><a href="#contact" class="sf-link">استفسري عن الخدمة ←</a></div></article>
+                        <article class="sf-service sf-service-primary" id="service-regular">
+                            <div class="sf-media sf-regular" role="img" aria-label="تصور مولد بالذكاء الاصطناعي للتدريب الاعتيادي، لا يمثل الخدمة الفعلية"><span class="sf-photo-label">تصور بصري · ليس صورة فعلية</span></div>
+                            <div class="sf-card-content"><div><h3>التدريب الاعتيادي</h3><p>نوع التمارين ومدتها والفئات المناسبة: تحتاج إلى تأكيد.</p></div><a href="#contact" class="sf-icon-link" aria-label="استفسري عن التدريب الاعتيادي">↙</a></div>
+                        </article>
+                        <article class="sf-service sf-service-side" id="service-suit">
+                            <div class="sf-media sf-suit" role="img" aria-label="تصور مولد بالذكاء الاصطناعي لملابس تدريب عامة، لا يمثل البدلة الفعلية"><span class="sf-photo-label">تصور بصري · ليس البدلة الفعلية</span></div>
+                            <div class="sf-card-content"><div><h3>التدريب بالبدلة</h3><p>تفاصيل التدريب وطريقة تقديمه تُضاف بعد الاعتماد.</p></div><a href="#contact" class="sf-icon-link" aria-label="استفسري عن التدريب بالبدلة">↙</a></div>
+                        </article>
+                        <article class="sf-service sf-service-side" id="service-kids">
+                            <div class="sf-media sf-kids" role="img" aria-label="تصور مولد بالذكاء الاصطناعي لمعدات فنون قتالية عامة"><span class="sf-photo-label">تصور بصري · ليس صورة فعلية</span></div>
+                            <div class="sf-card-content"><div><h3>فنون قتالية للأطفال</h3><p>كاراتيه / تايكوندو — الاسم النهائي والأعمار بحاجة إلى تأكيد.</p></div><a href="#contact" class="sf-icon-link" aria-label="استفسري عن فنون القتال للأطفال">↙</a></div>
+                        </article>
                     </div>
+                    <p class="sf-asset-note">الصور مولدة للتعبير عن الاتجاه البصري فقط؛ تُستبدل بصور معتمدة قبل النشر.</p>
                 </section>
-                <section class="sf-portfolio sf-section" id="portfolio"><div class="sf-container sf-portfolio-grid">
-                    <div><p class="sf-kicker">الملف التعريفي</p><h2>قصتنا تُروى بالصور.</h2><p>مساحة للنبذة والملف التعريفي والصور المعتمدة. لا توجد شهادات أو إنجازات أو صور حقيقية في المعاينة.</p><a href="#contact" class="sf-link">تواصلي معنا ←</a></div>
-                    <div class="sf-gallery"><div class="sf-photo sf-gallery-main" role="img" aria-label="صورة بيئة التدريب مطلوبة"><span class="sf-photo-shape" aria-hidden="true"></span><span class="sf-photo-label">بيئة التدريب<small>صورة مطلوبة</small></span></div><div class="sf-photo sf-gallery-secondary" role="img" aria-label="صورة النشاط مطلوبة"><span class="sf-photo-shape" aria-hidden="true"></span><span class="sf-photo-label">الأنشطة<small>صورة مطلوبة</small></span></div><div class="sf-photo sf-gallery-third" role="img" aria-label="صورة من الملف التعريفي مطلوبة"><span class="sf-photo-shape" aria-hidden="true"></span><span class="sf-photo-label">الملف التعريفي<small>صورة مطلوبة</small></span></div></div>
-                </div></section>
-                <section class="sf-container sf-section" id="trainers"><div class="sf-section-head"><div><p class="sf-kicker">المدربات</p><h2>الفريق الذي يرافقكِ.</h2></div><p>بطاقتان مثاليتان للعرض وليستا عدداً مؤكداً للفريق. الأسماء والصور والمؤهلات قيد الاعتماد.</p></div>
+                <section class="sf-portfolio" id="portfolio">
+                    <div class="sf-portfolio-image"><img src="/saudi_fitness_website/static/src/img/studio.webp" alt="مشهد تصوري مولد بالذكاء الاصطناعي لأدوات ومساحة تدريب، لا يمثل الموقع الحقيقي أو أعمالاً منفذة" width="1536" height="1024" loading="lazy"/><span class="sf-photo-label">تصور فني للصور المطلوبة</span></div>
+                    <div class="sf-portfolio-copy"><p class="sf-kicker">الملف التعريفي</p><h2>لكل رحلة<br/> <em>قصة.</em></h2><p>مساحة للنبذة والصور والملف التعريفي بعد تزويدنا بالمحتوى المعتمد. لا توجد شهادات أو إنجازات أو صور حقيقية في المعاينة.</p><a href="#contact" class="sf-link">تواصلي معنا <span aria-hidden="true">↙</span></a></div>
+                </section>
+                <section class="sf-container sf-section sf-trainers" id="trainers">
+                    <div class="sf-section-head sf-editorial-head"><div><p class="sf-kicker">المدربات</p><h2>تعرّفي على الفريق.</h2></div><p>بطاقتان للعرض فقط وليستا عدداً مؤكداً للفريق. الأسماء والصور والمؤهلات قيد الاعتماد.</p></div>
                     <div class="sf-trainer-grid">
-                        <article class="sf-trainer"><div class="sf-photo sf-portrait" role="img" aria-label="صورة المدربة مطلوبة"><span class="sf-photo-shape" aria-hidden="true"></span><span class="sf-photo-label">الصورة مطلوبة</span></div><div><h3>اسم المدربة (أ) — مطلوب</h3><p>التخصص والمؤهلات والنبذة تُضاف بعد التحقق.</p></div></article>
-                        <article class="sf-trainer"><div class="sf-photo sf-portrait" role="img" aria-label="صورة المدربة مطلوبة"><span class="sf-photo-shape" aria-hidden="true"></span><span class="sf-photo-label">الصورة مطلوبة</span></div><div><h3>اسم المدربة (ب) — مطلوب</h3><p>التخصص والمؤهلات والنبذة تُضاف بعد التحقق.</p></div></article>
+                        <article class="sf-trainer"><div class="sf-avatar" role="img" aria-label="صورة المدربة مطلوبة"><span class="sf-avatar-art" aria-hidden="true"></span><span>الصورة مطلوبة</span></div><div class="sf-trainer-details"><h3>اسم المدربة (أ) — مطلوب</h3><p>التخصص والمؤهلات والنبذة تُضاف بعد التحقق.</p></div></article>
+                        <article class="sf-trainer"><div class="sf-avatar sf-avatar-alt" role="img" aria-label="صورة المدربة مطلوبة"><span class="sf-avatar-art" aria-hidden="true"></span><span>الصورة مطلوبة</span></div><div class="sf-trainer-details"><h3>اسم المدربة (ب) — مطلوب</h3><p>التخصص والمؤهلات والنبذة تُضاف بعد التحقق.</p></div></article>
                     </div>
                 </section>
-                <section class="sf-packages sf-section" id="packages"><div class="sf-container"><div class="sf-section-head"><div><p class="sf-kicker">الباقات</p><h2>مساحة لجدولكِ وأهدافكِ.</h2></div><p>عدد الجلسات والمدد مبدئية من النقاش السابق. الأسعار والسياسات بحاجة إلى اعتماد.</p></div>
-                    <div class="sf-package-grid"><t t-foreach="packages" t-as="pkg"><article class="sf-package"><p class="sf-duration"><t t-out="pkg['duration']"/> · مبدئي</p><div class="sf-number"><strong t-out="pkg['sessions']"/> <span>جلسة</span></div><p class="sf-price">السعر: غير محدد</p><p>مدة الجلسة والصلاحية وسياسة الإلغاء: قيد التأكيد.</p><a class="sf-btn" t-att-href="'/fitness/checkout?package=' + pkg['id']">معاينة الدفع ←</a></article></t></div>
-                    <p class="sf-payment-note">تابي · تمارا · بوابة أخرى (غير محددة) — خيارات مطروحة فقط، لم يتم ربط أي حساب.</p>
-                </div></section>
-                <section class="sf-container sf-section sf-contact" id="contact"><div><p class="sf-kicker">التواصل</p><h2>يسعدنا تواصلكِ.</h2><p>القنوات الفعلية تُضاف بعد الاعتماد. لا ترسلي بيانات شخصية في هذه المعاينة.</p><a class="sf-btn" href="/fitness/checkout">معاينة طلب الدفع ←</a></div>
+                <section class="sf-packages sf-section" id="packages">
+                    <div class="sf-container sf-packages-layout">
+                        <div class="sf-packages-intro"><p class="sf-kicker">الباقات</p><h2>جلستكِ.<br/> <em>خطوتكِ التالية.</em></h2><p>عدد الجلسات والمدد مبدئية من النقاش السابق. الأسعار والسياسات بحاجة إلى اعتماد.</p><p class="sf-payment-note">تابي · تمارا · بوابة أخرى (غير محددة) — خيارات للمعاينة فقط، لم يتم ربط أي حساب.</p></div>
+                        <div class="sf-package-grid"><t t-foreach="packages" t-as="pkg">
+                            <article class="sf-package"><div class="sf-number"><strong t-out="pkg['sessions']"/> <span>جلسة</span></div><div class="sf-package-detail"><h3 t-out="pkg['duration']"/><p class="sf-price">السعر: غير محدد</p><p>المدة والصلاحية والإلغاء بحاجة إلى تأكيد.</p></div><a class="sf-btn" t-att-href="'/fitness/checkout?package=' + pkg['id']">معاينة الدفع <span aria-hidden="true">↙</span></a></article>
+                        </t></div>
+                    </div>
+                </section>
+                <section class="sf-container sf-section sf-contact" id="contact">
+                    <div><p class="sf-kicker">التواصل</p><h2>جاهزة للخطوة التالية؟</h2><p>القنوات الفعلية تُضاف بعد الاعتماد. لا ترسلي بيانات شخصية في هذه المعاينة.</p><a class="sf-btn" href="/fitness/checkout">معاينة طلب الدفع <span aria-hidden="true">↙</span></a></div>
                     <dl class="sf-contact-list"><div><dt>واتساب / الهاتف</dt><dd>الرقم مطلوب</dd></div><div><dt>البريد الإلكتروني</dt><dd>العنوان مطلوب</dd></div><div><dt>الموقع / طريقة تقديم التدريب</dt><dd>التفاصيل تحتاج إلى تأكيد</dd></div><div><dt>حسابات التواصل</dt><dd>الروابط المعتمدة مطلوبة</dd></div></dl>
                 </section>
             </div>
