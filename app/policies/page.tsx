@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { Header, Footer } from "../components";
+export default function Policies(){return <><Header/><main id="main" className="shell section policy"><Link className="text-link" href="/">→ العودة للرئيسية</Link><h1 className="page-title">السياسات — مسودة انتظار</h1><p>هذه الصفحة ليست سياسة قانونية معتمدة. المعاينة لا تستقبل طلبات أو بيانات دفع.</p><h2>الخصوصية</h2><p>يلزم تحديد المسؤول عن البيانات، أغراض المعالجة، الاحتفاظ، حقوق العملاء، الاستضافة والوصول قبل التشغيل.</p><h2>الشروط والإلغاء والاسترجاع</h2><p>يلزم توفير شروط الخدمة وصلاحية الباقة وسياسة الإلغاء والاسترجاع وموافقة العميلة قبل قبول أي دفع.</p></main><Footer/></>;}
