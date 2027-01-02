@@ -1,0 +1,42 @@
+[
+  {
+    "width": 320,
+    "intro": "escape",
+    "hero_motion": true,
+    "scroll_reveal": true,
+    "reduced_motion": true,
+    "language_switch": true,
+    "no_external_requests": true,
+    "no_js_errors": true
+  },
+  {
+    "width": 390,
+    "intro": "skip/replay",
+    "hero_motion": true,
+    "scroll_reveal": true,
+    "reduced_motion": true,
+    "language_switch": true,
+    "no_external_requests": true,
+    "no_js_errors": true
+  },
+  {
+    "width": 768,
+    "intro": "automatic",
+    "hero_motion": true,
+    "scroll_reveal": true,
+    "reduced_motion": true,
+    "language_switch": true,
+    "no_external_requests": true,
+    "no_js_errors": true
+  },
+  {
+    "width": 1440,
+    "intro": "automatic",
+    "hero_motion": true,
+    "scroll_reveal": true,
+    "reduced_motion": true,
+    "language_switch": true,
+    "no_external_requests": true,
+    "no_js_errors": true
+  }
+]

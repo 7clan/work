@@ -1,3 +1,17 @@
+# Feminine Force Fitness — native Odoo 19
+
+**Current verified implementation:** [`fff-verified/`](fff-verified/README.md), module `fff_fitness_website` version 19.0.1.4.1. Start here, not the earlier prototype at the repository root.
+
+- [Actual Odoo desktop/mobile recording](fff-verified/qa/FFF_Native_Odoo19_Proof.mp4)
+- [Native verification results](fff-verified/qa/NATIVE_VERIFICATION.md)
+- [Current setup instructions](fff-verified/README.md)
+
+Verified against the HTML client video: 16 exact RGB screenshot pairs, native HttpCase passed, and no browser JS errors. Local test only; no live payments or deployment. Original branch prototype is retained below for reference and to avoid deleting prior work.
+
+---
+
+## Earlier prototype (historical)
+
 # Native Saudi fitness website — Odoo 19
 
 Installable Odoo website addon `saudi_fitness_website`, intended for **Odoo 19.0 Community or Enterprise** on a deployment that allows custom Python addons (not standard Odoo Online). Depends only on official `website` (and its transitive dependencies). Uses the native Odoo website layout, QWeb, server HTTP controllers and frontend asset bundle. No headless frontend, Next.js, third-party payment addon or business models. Editorial sports campaign design: midnight indigo, warm orange accent, Kufi Arabic headings, authentic-looking AI-generated conceptual campaign photographs (not actual client facilities or staff), asymmetric services and an editorial package list. All actual business photos, names, prices and identity remain unapproved.

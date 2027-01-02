@@ -1,0 +1,4 @@
+Odoo Server 19.0-20261223
+postgres (PostgreSQL) 16.16
+FFF module: installed / version 19.0.1.4.1
+GET /fff: HTTP 200

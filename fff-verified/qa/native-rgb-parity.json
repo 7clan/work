@@ -1,0 +1,162 @@
+[
+  {
+    "viewport": 320,
+    "language": "en",
+    "area": "full_page",
+    "dimensions": [
+      320,
+      4922
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 320,
+    "language": "en",
+    "area": "hero",
+    "dimensions": [
+      320,
+      730
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 320,
+    "language": "ar",
+    "area": "full_page",
+    "dimensions": [
+      320,
+      5036
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 320,
+    "language": "ar",
+    "area": "hero",
+    "dimensions": [
+      320,
+      730
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 390,
+    "language": "en",
+    "area": "full_page",
+    "dimensions": [
+      390,
+      4786
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 390,
+    "language": "en",
+    "area": "hero",
+    "dimensions": [
+      390,
+      844
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 390,
+    "language": "ar",
+    "area": "full_page",
+    "dimensions": [
+      390,
+      4758
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 390,
+    "language": "ar",
+    "area": "hero",
+    "dimensions": [
+      390,
+      844
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 768,
+    "language": "en",
+    "area": "full_page",
+    "dimensions": [
+      768,
+      4160
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 768,
+    "language": "en",
+    "area": "hero",
+    "dimensions": [
+      768,
+      1024
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 768,
+    "language": "ar",
+    "area": "full_page",
+    "dimensions": [
+      768,
+      4285
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 768,
+    "language": "ar",
+    "area": "hero",
+    "dimensions": [
+      768,
+      1024
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 1440,
+    "language": "en",
+    "area": "full_page",
+    "dimensions": [
+      1440,
+      3959
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 1440,
+    "language": "en",
+    "area": "hero",
+    "dimensions": [
+      1440,
+      900
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 1440,
+    "language": "ar",
+    "area": "full_page",
+    "dimensions": [
+      1440,
+      4154
+    ],
+    "pixel_identical_rgb": true
+  },
+  {
+    "viewport": 1440,
+    "language": "ar",
+    "area": "hero",
+    "dimensions": [
+      1440,
+      900
+    ],
+    "pixel_identical_rgb": true
+  }
+]

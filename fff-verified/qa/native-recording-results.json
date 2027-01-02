@@ -1,0 +1,26 @@
+[
+  {
+    "recording": "desktop",
+    "url": "http://127.0.0.1:8069/fff",
+    "status": 200,
+    "viewport": [
+      1440,
+      900
+    ],
+    "frames": 612,
+    "native_actions": "intro, gallery, Arabic/English, journey, packages and contact anchor navigation",
+    "errors": []
+  },
+  {
+    "recording": "mobile",
+    "url": "http://127.0.0.1:8069/fff",
+    "status": 200,
+    "viewport": [
+      390,
+      844
+    ],
+    "frames": 681,
+    "native_actions": "intro, gallery, Arabic/English, journey, packages and contact anchor navigation",
+    "errors": []
+  }
+]

@@ -1,0 +1,1 @@
+Original offline browser test references are retained for historical context. On 2 January 2027 the module was installed in official Odoo 19 and tested with PostgreSQL 16. Read NATIVE_VERIFICATION.md and the two native JSON files for actual results.

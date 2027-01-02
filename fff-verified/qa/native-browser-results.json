@@ -1,0 +1,126 @@
+[
+  {
+    "viewport": 320,
+    "lang": "en",
+    "hero": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "full_page": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "errors": []
+  },
+  {
+    "viewport": 320,
+    "lang": "ar",
+    "hero": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "full_page": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "errors": []
+  },
+  {
+    "viewport": 390,
+    "lang": "en",
+    "hero": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "full_page": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "errors": []
+  },
+  {
+    "viewport": 390,
+    "lang": "ar",
+    "hero": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "full_page": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "errors": []
+  },
+  {
+    "viewport": 768,
+    "lang": "en",
+    "hero": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "full_page": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "errors": []
+  },
+  {
+    "viewport": 768,
+    "lang": "ar",
+    "hero": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "full_page": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "errors": []
+  },
+  {
+    "viewport": 1440,
+    "lang": "en",
+    "hero": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "full_page": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "errors": []
+  },
+  {
+    "viewport": 1440,
+    "lang": "ar",
+    "hero": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "full_page": {
+      "same_dimensions": true,
+      "changed_px_pct": 0.0,
+      "MAE": 0.0
+    },
+    "errors": []
+  },
+  {
+    "native_motion": "intro, skip, replay, Escape and hero drift passed",
+    "errors": []
+  }
+]
