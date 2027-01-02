@@ -1,7 +1,7 @@
 {
     "name": "Feminine Force Fitness - Phase 1 Website",
     "summary": "Private bilingual informational website for the FFF home EMS service",
-    "version": "19.0.1.4.1",
+    "version": "19.0.1.5.0",
     "category": "Website",
     "license": "LGPL-3",
     "depends": ["website"],

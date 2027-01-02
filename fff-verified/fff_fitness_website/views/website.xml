@@ -47,13 +47,81 @@
               <article class="fo-step fo-reveal"><span class="fo-num">04</span><div><h3 data-fff-en="Cool-down and recovery" data-fff-ar="التهدئة والاستشفاء">Cool-down and recovery</h3><p data-fff-en="Guided stretching, mobility and relaxation to finish the session." data-fff-ar="حركات إطالة ومرونة واسترخاء في ختام الجلسة.">Guided stretching, mobility and relaxation to finish the session.</p></div></article>
             </div>
           </section>
-          <section class="fo-packages" id="packages">
-            <div class="fo-container fo-section fo-packages-layout">
-              <div class="fo-package-intro fo-reveal"><p class="fo-kicker" data-fff-en="Packages" data-fff-ar="الباقات">Packages</p><h2 data-fff-en="Training " data-fff-ar="باقات ">Training <em data-fff-en="packages." data-fff-ar="التدريب.">packages.</em></h2><p data-fff-en="Proposed plans. Session counts, durations and prices are subject to confirmation." data-fff-ar="باقات مقترحة. عدد الجلسات والمدة والأسعار قيد الاعتماد.">Proposed plans. Session counts, durations and prices are subject to confirmation.</p></div>
-              <div class="fo-package-list">
-                <article class="fo-package fo-reveal"><div class="fo-package-count"><strong>8</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div><div><h3 data-fff-en="One month" data-fff-ar="شهر واحد">One month</h3><p data-fff-en="Pricing and details pending approval" data-fff-ar="السعر والتفاصيل قيد الاعتماد">Pricing and details pending approval</p></div><a class="fo-link fo-light-link" href="#contact" data-fff-en="Enquire " data-fff-ar="استفسري ">Enquire <span aria-hidden="true" data-fff-en="→" data-fff-ar="↙">→</span></a></article>
-                <article class="fo-package fo-reveal"><div class="fo-package-count"><strong>18</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div><div><h3 data-fff-en="Two months" data-fff-ar="شهران">Two months</h3><p data-fff-en="Pricing and details pending approval" data-fff-ar="السعر والتفاصيل قيد الاعتماد">Pricing and details pending approval</p></div><a class="fo-link fo-light-link" href="#contact" data-fff-en="Enquire " data-fff-ar="استفسري ">Enquire <span aria-hidden="true" data-fff-en="→" data-fff-ar="↙">→</span></a></article>
-                <article class="fo-package fo-reveal"><div class="fo-package-count"><strong>32</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div><div><h3 data-fff-en="Three months" data-fff-ar="ثلاثة أشهر">Three months</h3><p data-fff-en="Pricing and details pending approval" data-fff-ar="السعر والتفاصيل قيد الاعتماد">Pricing and details pending approval</p></div><a class="fo-link fo-light-link" href="#contact" data-fff-en="Enquire " data-fff-ar="استفسري ">Enquire <span aria-hidden="true" data-fff-en="→" data-fff-ar="↙">→</span></a></article>
+          <section class="fo-packages" id="packages" aria-labelledby="fff-packages-heading">
+            <div class="fo-container fo-section fo-catalogue">
+              <div class="fo-catalogue-heading fo-reveal">
+                <div class="fo-package-intro"><p class="fo-kicker" data-fff-en="Packages" data-fff-ar="الباقات">Packages</p><h2 id="fff-packages-heading" data-fff-en="Training " data-fff-ar="باقات ">Training <em data-fff-en="packages." data-fff-ar="التدريب.">packages.</em></h2></div>
+                <p class="fo-catalogue-lead" data-fff-en="Compare session counts and validity periods across our different training packages." data-fff-ar="قارني بين عدد الجلسات ومدد الصلاحية في باقات التدريب المختلفة.">Compare session counts and validity periods across our different training packages.</p>
+              </div>
+              <div class="fo-catalogue-grid">
+                <article class="fo-catalogue-card fo-reveal" data-package-category="ems" aria-labelledby="fff-package-ems">
+                  <div class="fo-catalogue-card-head">
+                    <h3 id="fff-package-ems" data-fff-en="EMS" data-fff-ar="التحفيز العضلي الكهربائي (EMS)">EMS</h3>
+                    <a class="fo-catalogue-enquire" href="#contact" aria-label="Enquire about EMS" data-fff-en-aria-label="Enquire about EMS" data-fff-ar-aria-label="الاستفسار عن التحفيز العضلي الكهربائي (EMS)" data-fff-en="Enquire" data-fff-ar="استفسري">Enquire</a>
+                  </div>
+                  <ul class="fo-plan-grid">
+                    <li class="fo-plan" data-sessions="8" data-validity-days="40">
+                      <div class="fo-plan-count"><strong>8</strong><span data-fff-en="sessions" data-fff-ar="جلسات">sessions</span></div>
+                      <div class="fo-plan-validity"><span data-fff-en="Validity" data-fff-ar="الصلاحية">Validity</span><strong>40 <span data-fff-en="days" data-fff-ar="يومًا">days</span></strong></div>
+                    </li>
+                    <li class="fo-plan" data-sessions="12" data-validity-days="60">
+                      <div class="fo-plan-count"><strong>12</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div>
+                      <div class="fo-plan-validity"><span data-fff-en="Validity" data-fff-ar="الصلاحية">Validity</span><strong>60 <span data-fff-en="days" data-fff-ar="يومًا">days</span></strong></div>
+                    </li>
+                    <li class="fo-plan" data-sessions="16" data-validity-days="80">
+                      <div class="fo-plan-count"><strong>16</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div>
+                      <div class="fo-plan-validity"><span data-fff-en="Validity" data-fff-ar="الصلاحية">Validity</span><strong>80 <span data-fff-en="days" data-fff-ar="يومًا">days</span></strong></div>
+                    </li>
+                    <li class="fo-plan" data-sessions="32" data-validity-days="150">
+                      <div class="fo-plan-count"><strong>32</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div>
+                      <div class="fo-plan-validity"><span data-fff-en="Validity" data-fff-ar="الصلاحية">Validity</span><strong>150 <span data-fff-en="days" data-fff-ar="يومًا">days</span></strong></div>
+                    </li>
+                  </ul>
+                </article>
+                <article class="fo-catalogue-card fo-reveal" data-package-category="personal" aria-labelledby="fff-package-personal">
+                  <div class="fo-catalogue-card-head">
+                    <h3 id="fff-package-personal" data-fff-en="Personal training" data-fff-ar="التدريب الشخصي">Personal training</h3>
+                    <a class="fo-catalogue-enquire" href="#contact" aria-label="Enquire about Personal training" data-fff-en-aria-label="Enquire about Personal training" data-fff-ar-aria-label="الاستفسار عن التدريب الشخصي" data-fff-en="Enquire" data-fff-ar="استفسري">Enquire</a>
+                  </div>
+                  <ul class="fo-plan-grid">
+                    <li class="fo-plan" data-sessions="12" data-validity-days="30">
+                      <div class="fo-plan-count"><strong>12</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div>
+                      <div class="fo-plan-validity"><span data-fff-en="Validity" data-fff-ar="الصلاحية">Validity</span><strong>30 <span data-fff-en="days" data-fff-ar="يومًا">days</span></strong></div>
+                    </li>
+                  </ul>
+                </article>
+                <article class="fo-catalogue-card fo-reveal" data-package-category="combo" aria-labelledby="fff-package-combo">
+                  <div class="fo-catalogue-card-head">
+                    <h3 id="fff-package-combo" data-fff-en="Combo" data-fff-ar="الباقة المدمجة">Combo</h3>
+                    <a class="fo-catalogue-enquire" href="#contact" aria-label="Enquire about Combo" data-fff-en-aria-label="Enquire about Combo" data-fff-ar-aria-label="الاستفسار عن الباقة المدمجة" data-fff-en="Enquire" data-fff-ar="استفسري">Enquire</a>
+                  </div>
+                  <ul class="fo-plan-grid">
+                    <li class="fo-plan" data-sessions="20" data-validity-days="40">
+                      <div class="fo-plan-count"><strong>20</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div>
+                      <div class="fo-plan-validity"><span data-fff-en="Validity" data-fff-ar="الصلاحية">Validity</span><strong>40 <span data-fff-en="days" data-fff-ar="يومًا">days</span></strong></div>
+                    </li>
+                    <li class="fo-plan" data-sessions="40" data-validity-days="90">
+                      <div class="fo-plan-count"><strong>40</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div>
+                      <div class="fo-plan-validity"><span data-fff-en="Validity" data-fff-ar="الصلاحية">Validity</span><strong>90 <span data-fff-en="days" data-fff-ar="يومًا">days</span></strong></div>
+                    </li>
+                  </ul>
+                </article>
+                <article class="fo-catalogue-card fo-reveal" data-package-category="duo-ems" aria-labelledby="fff-package-duo-ems">
+                  <div class="fo-catalogue-card-head">
+                    <h3 id="fff-package-duo-ems" data-fff-en="Duo EMS" data-fff-ar="التحفيز العضلي الثنائي (Duo EMS)">Duo EMS</h3>
+                    <a class="fo-catalogue-enquire" href="#contact" aria-label="Enquire about Duo EMS" data-fff-en-aria-label="Enquire about Duo EMS" data-fff-ar-aria-label="الاستفسار عن التحفيز العضلي الثنائي (Duo EMS)" data-fff-en="Enquire" data-fff-ar="استفسري">Enquire</a>
+                  </div>
+                  <ul class="fo-plan-grid">
+                    <li class="fo-plan" data-sessions="16" data-validity-days="80">
+                      <div class="fo-plan-count"><strong>16</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div>
+                      <div class="fo-plan-validity"><span data-fff-en="Validity" data-fff-ar="الصلاحية">Validity</span><strong>80 <span data-fff-en="days" data-fff-ar="يومًا">days</span></strong></div>
+                    </li>
+                    <li class="fo-plan" data-sessions="24" data-validity-days="100">
+                      <div class="fo-plan-count"><strong>24</strong><span data-fff-en="sessions" data-fff-ar="جلسة">sessions</span></div>
+                      <div class="fo-plan-validity"><span data-fff-en="Validity" data-fff-ar="الصلاحية">Validity</span><strong>100 <span data-fff-en="days" data-fff-ar="يوم">days</span></strong></div>
+                    </li>
+                  </ul>
+                </article>
               </div>
             </div>
           </section>
@@ -68,7 +136,7 @@
             </div>
           </section>
         </main>
-        <footer class="fo-footer"><div class="fo-container fo-footer-inner"><a class="fo-brand" href="#fff-top"><span class="fo-logo"><img src="/fff_fitness_website/static/src/img/brand-guide.jpg" alt="Feminine Force Fitness" width="1000" height="1000"/></span></a><p data-fff-en="Private design review · Images from the supplied company profile" data-fff-ar="معاينة خاصة للمراجعة · الصور من الملف التعريفي المُرسل">Private design review · Images from the supplied company profile</p><a class="fo-link fo-light-link" href="#fff-top" data-fff-en="Back to top ↑" data-fff-ar="العودة للأعلى ↑">Back to top ↑</a><button type="button" class="fo-replay" data-fff-replay-intro="" data-fff-en="Replay intro" data-fff-ar="إعادة عرض المقدمة" hidden="hidden">Replay intro</button><div class="fo-notice" data-fff-en="Private preview · Package and contact details pending approval" data-fff-ar="معاينة خاصة · تفاصيل الباقات والتواصل قيد الاعتماد">Private preview · Package and contact details pending approval</div>
+        <footer class="fo-footer"><div class="fo-container fo-footer-inner"><a class="fo-brand" href="#fff-top"><span class="fo-logo"><img src="/fff_fitness_website/static/src/img/brand-guide.jpg" alt="Feminine Force Fitness" width="1000" height="1000"/></span></a><p data-fff-en="Private design review · Images from the supplied company profile" data-fff-ar="معاينة خاصة للمراجعة · الصور من الملف التعريفي المُرسل">Private design review · Images from the supplied company profile</p><a class="fo-link fo-light-link" href="#fff-top" data-fff-en="Back to top ↑" data-fff-ar="العودة للأعلى ↑">Back to top ↑</a><button type="button" class="fo-replay" data-fff-replay-intro="" data-fff-en="Replay intro" data-fff-ar="إعادة عرض المقدمة" hidden="hidden">Replay intro</button><div class="fo-notice" data-fff-en="Private preview · Contact details pending approval" data-fff-ar="معاينة خاصة · تفاصيل التواصل قيد الاعتماد">Private preview · Contact details pending approval</div>
           </div></footer>
       </div>
     </t>
